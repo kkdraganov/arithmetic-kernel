@@ -1,0 +1,6 @@
+# Standalone build: make -C /lib/modules/$(uname -r)/build M=$PWD/kernel modules
+
+obj-m := calc.o
+
+CALC_INCLUDE_DIR ?= $(src)/../include
+ccflags-y := -I$(CALC_INCLUDE_DIR)
