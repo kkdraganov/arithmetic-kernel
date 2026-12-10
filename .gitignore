@@ -1,0 +1,19 @@
+# CMake build directory
+/build/
+
+# Kbuild artifacts
+*.o
+*.ko
+*.mod
+*.mod.c
+*.mod.o
+*.cmd
+.*.cmd
+.*.d
+Module.symvers
+modules.order
+.tmp_versions/
+
+# Python
+__pycache__/
+*.pyc
