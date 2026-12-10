@@ -76,7 +76,7 @@ def main():
         if choice == exit_choice:
             break
         if choice not in choices:
-            print("Invalid command.")
+            print("Invalid command.\n")
             continue
 
         a = read_int("Enter operand 1: ")
@@ -93,6 +93,8 @@ def main():
             print(f"Result is {reply[1]}!")
         else:
             print("Error: " + " ".join(reply[1:]))
+
+        print()
 
     file.close()
     sock.close()
